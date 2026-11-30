@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-11-30T04:00:31.835Z",
+  "generated_at": "2026-11-30T04:08:54.311Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -1819,9 +1819,9 @@
       "name": "Bing News (world): lumpy skin disease outbreaks",
       "enabled": 1,
       "interval_minutes": 360,
-      "last_run_at": "2026-11-29 22:00:03",
-      "last_success_at": "2026-11-29 22:00:03",
-      "last_item_at": "2026-11-29 22:00:03",
+      "last_run_at": "2026-11-30 04:08:54",
+      "last_success_at": "2026-11-30 04:08:54",
+      "last_item_at": "2026-11-30 04:08:54",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2030,7 +2030,8 @@
         },
         {
           "t": "2026-11-30T04:00:32.224Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 617
         }
       ]
     },
