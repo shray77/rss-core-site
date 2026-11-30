@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-11-30T16:00:18.442Z",
+  "generated_at": "2026-11-30T16:07:43.919Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -234,13 +234,13 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:03",
-      "last_success_at": "2026-11-30 12:00:03",
-      "last_item_at": "2026-11-30 12:00:03",
+      "last_run_at": "2026-11-30 16:07:26",
+      "last_success_at": "2026-11-30 16:07:26",
+      "last_item_at": "2026-11-30 16:07:26",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 888,
+      "entries": 889,
       "stale": false,
       "error_code": null,
       "history": [
@@ -449,7 +449,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 601
         }
       ]
     },
@@ -916,9 +917,9 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:26",
-      "last_success_at": "2026-11-30 12:00:26",
-      "last_item_at": "2026-11-30 12:00:26",
+      "last_run_at": "2026-11-30 16:07:28",
+      "last_success_at": "2026-11-30 16:07:28",
+      "last_item_at": "2026-11-30 16:07:28",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1132,7 +1133,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 487
         }
       ]
     },
@@ -1141,13 +1143,13 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:04",
-      "last_success_at": "2026-11-30 12:00:04",
-      "last_item_at": "2026-11-30 12:00:04",
+      "last_run_at": "2026-11-30 16:07:28",
+      "last_success_at": "2026-11-30 16:07:28",
+      "last_item_at": "2026-11-30 16:07:28",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 930,
+      "entries": 933,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1356,7 +1358,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 584
         }
       ]
     },
@@ -1365,13 +1368,13 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:04",
-      "last_success_at": "2026-11-30 12:00:04",
-      "last_item_at": "2026-11-30 12:00:04",
+      "last_run_at": "2026-11-30 16:07:27",
+      "last_success_at": "2026-11-30 16:07:27",
+      "last_item_at": "2026-11-30 16:07:27",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 743,
+      "entries": 746,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1580,7 +1583,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 593
         }
       ]
     },
@@ -1589,13 +1593,13 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:03",
-      "last_success_at": "2026-11-30 12:00:03",
-      "last_item_at": "2026-11-30 12:00:03",
+      "last_run_at": "2026-11-30 16:07:26",
+      "last_success_at": "2026-11-30 16:07:26",
+      "last_item_at": "2026-11-30 16:07:26",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 708,
+      "entries": 710,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1804,7 +1808,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 576
         }
       ]
     },
@@ -2034,9 +2039,9 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:55",
-      "last_success_at": "2026-11-30 12:00:55",
-      "last_item_at": "2026-11-30 12:00:55",
+      "last_run_at": "2026-11-30 16:07:43",
+      "last_success_at": "2026-11-30 16:07:43",
+      "last_item_at": "2026-11-30 16:07:43",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2249,7 +2254,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 8045
         }
       ]
     },
@@ -2258,9 +2264,9 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:26",
-      "last_success_at": "2026-11-30 12:00:26",
-      "last_item_at": "2026-11-30 12:00:26",
+      "last_run_at": "2026-11-30 16:07:35",
+      "last_success_at": "2026-11-30 16:07:35",
+      "last_item_at": "2026-11-30 16:07:35",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2476,7 +2482,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 7009
         }
       ]
     },
@@ -4472,9 +4479,9 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-11-30 12:00:02",
-      "last_success_at": "2026-11-30 12:00:02",
-      "last_item_at": "2026-11-30 12:00:02",
+      "last_run_at": "2026-11-30 16:07:25",
+      "last_success_at": "2026-11-30 16:07:25",
+      "last_item_at": "2026-11-30 16:07:25",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4698,7 +4705,8 @@
         },
         {
           "t": "2026-11-30T16:00:20.294Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1036
         }
       ]
     },
