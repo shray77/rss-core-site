@@ -1,15 +1,15 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-07T02:00:15.521Z",
+  "generated_at": "2026-12-07T02:02:42.961Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
       "name": "Bing News: вспышки АЧС",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-06 22:00:02",
-      "last_success_at": "2026-12-06 22:00:02",
-      "last_item_at": "2026-12-06 22:00:02",
+      "last_run_at": "2026-12-07 02:02:42",
+      "last_success_at": "2026-12-07 02:02:42",
+      "last_item_at": "2026-12-07 02:02:42",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -224,7 +224,8 @@
         },
         {
           "t": "2026-12-07T02:00:15.998Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 462
         }
       ]
     },
@@ -2260,9 +2261,9 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-06 20:23:13",
-      "last_success_at": "2026-12-06 20:23:13",
-      "last_item_at": "2026-12-06 20:23:13",
+      "last_run_at": "2026-12-07 02:02:42",
+      "last_success_at": "2026-12-07 02:02:42",
+      "last_item_at": "2026-12-07 02:02:42",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2477,7 +2478,8 @@
         },
         {
           "t": "2026-12-07T02:00:15.998Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1312
         }
       ]
     },
