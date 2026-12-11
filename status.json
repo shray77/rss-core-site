@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-11T04:00:02.318Z",
+  "generated_at": "2026-12-11T04:43:00.492Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -913,9 +913,9 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-11 00:00:15",
-      "last_success_at": "2026-12-11 00:00:15",
-      "last_item_at": "2026-12-11 00:00:15",
+      "last_run_at": "2026-12-11 04:42:44",
+      "last_success_at": "2026-12-11 04:42:44",
+      "last_item_at": "2026-12-11 04:42:44",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1128,7 +1128,8 @@
         },
         {
           "t": "2026-12-11T04:00:02.854Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 545
         }
       ]
     },
@@ -1137,13 +1138,13 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-11 00:00:15",
-      "last_success_at": "2026-12-11 00:00:15",
-      "last_item_at": "2026-12-10 16:00:06",
+      "last_run_at": "2026-12-11 04:42:45",
+      "last_success_at": "2026-12-11 04:42:45",
+      "last_item_at": "2026-12-11 04:42:45",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 999,
+      "entries": 1000,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1351,7 +1352,8 @@
         },
         {
           "t": "2026-12-11T04:00:02.854Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1336
         }
       ]
     },
@@ -2029,20 +2031,16 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-11 00:00:27",
+      "last_run_at": "2026-12-11 04:43:00",
       "last_success_at": "2026-12-11 00:00:27",
       "last_item_at": "2026-11-30 22:00:09",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(SRC%3AAGR)%20AND%20(veterinary%20OR%20%22animal%20health%22%20OR%20%22animal%20disease%22%20OR%20livestock%20OR%20poultry%20OR%20swine%20OR%20cattle)&format=json&pageSize=12&sort=P_PDATE_D%20desc&resultType=core",
+      "consecutive_failures": 1,
       "entries": 11,
       "stale": true,
-      "error_code": null,
+      "error_code": "server",
       "history": [
-        {
-          "t": "2026-12-07T06:00:02.992Z",
-          "s": "stale"
-        },
         {
           "t": "2026-12-07T08:00:42.087Z",
           "s": "stale",
@@ -2244,6 +2242,11 @@
         {
           "t": "2026-12-11T04:00:02.854Z",
           "s": "stale"
+        },
+        {
+          "t": "2026-12-11T04:43:00.708Z",
+          "s": "err",
+          "e": "server"
         }
       ]
     },
@@ -4488,21 +4491,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-11 00:00:12",
-      "last_success_at": "2026-12-10 16:00:05",
-      "last_item_at": "2026-12-10 16:00:05",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20infectious%20diseases&retmax=12&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 666,
+      "last_run_at": "2026-12-11 04:42:43",
+      "last_success_at": "2026-12-11 04:42:43",
+      "last_item_at": "2026-12-11 04:42:43",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 671,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-07T06:00:02.992Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-07T08:00:42.087Z",
           "s": "err",
@@ -4720,6 +4718,11 @@
           "t": "2026-12-11T04:00:02.854Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-11T04:43:00.708Z",
+          "s": "ok",
+          "ms": 605
         }
       ]
     },
