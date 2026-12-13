@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-13T04:00:03.162Z",
+  "generated_at": "2026-12-13T04:18:24.853Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -236,9 +236,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-13 00:00:07",
-      "last_success_at": "2026-12-13 00:00:07",
-      "last_item_at": "2026-12-13 00:00:07",
+      "last_run_at": "2026-12-13 04:18:24",
+      "last_success_at": "2026-12-13 04:18:24",
+      "last_item_at": "2026-12-13 04:18:24",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -450,7 +450,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 596
         }
       ]
     },
@@ -2916,9 +2917,9 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:32",
-      "last_success_at": "2026-12-12 16:00:32",
-      "last_item_at": "2026-12-12 16:00:32",
+      "last_run_at": "2026-12-13 04:18:22",
+      "last_success_at": "2026-12-13 04:18:22",
+      "last_item_at": "2026-12-13 04:18:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3140,7 +3141,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -3149,9 +3151,9 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:32",
-      "last_success_at": "2026-12-12 16:00:32",
-      "last_item_at": "2026-12-12 16:00:32",
+      "last_run_at": "2026-12-13 04:18:22",
+      "last_success_at": "2026-12-13 04:18:22",
+      "last_item_at": "2026-12-13 04:18:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3361,7 +3363,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -3370,9 +3373,9 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:33",
-      "last_success_at": "2026-12-12 16:00:33",
-      "last_item_at": "2026-12-12 16:00:33",
+      "last_run_at": "2026-12-13 04:18:23",
+      "last_success_at": "2026-12-13 04:18:23",
+      "last_item_at": "2026-12-13 04:18:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3576,7 +3579,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -3585,9 +3589,9 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:33",
-      "last_success_at": "2026-12-12 16:00:33",
-      "last_item_at": "2026-12-12 16:00:33",
+      "last_run_at": "2026-12-13 04:18:23",
+      "last_success_at": "2026-12-13 04:18:23",
+      "last_item_at": "2026-12-13 04:18:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3797,7 +3801,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -3806,21 +3811,16 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:21",
-      "last_success_at": "2026-12-12 02:00:23",
-      "last_item_at": "2026-12-12 02:00:23",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20anesthesia%20OR%20analgesia&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 350,
+      "last_run_at": "2026-12-13 04:18:21",
+      "last_success_at": "2026-12-13 04:18:21",
+      "last_item_at": "2026-12-13 04:18:21",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 355,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-09T06:01:00.971Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-09T07:53:35.504Z",
           "s": "err",
@@ -4031,6 +4031,11 @@
           "t": "2026-12-13T04:00:03.692Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-13T04:18:25.022Z",
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -4039,9 +4044,9 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:32",
-      "last_success_at": "2026-12-12 16:00:32",
-      "last_item_at": "2026-12-12 16:00:32",
+      "last_run_at": "2026-12-13 04:18:23",
+      "last_success_at": "2026-12-13 04:18:23",
+      "last_item_at": "2026-12-13 04:18:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4257,7 +4262,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -4487,21 +4493,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-13 00:00:06",
-      "last_success_at": "2026-12-12 10:00:10",
-      "last_item_at": "2026-12-12 10:00:10",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20infectious%20diseases&retmax=12&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 2,
-      "entries": 680,
+      "last_run_at": "2026-12-13 04:18:23",
+      "last_success_at": "2026-12-13 04:18:23",
+      "last_item_at": "2026-12-13 04:18:23",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 687,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-09T07:53:35.504Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-09T10:00:03.628Z",
           "s": "err",
@@ -4714,6 +4715,11 @@
           "t": "2026-12-13T04:00:03.692Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-13T04:18:25.022Z",
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -4722,9 +4728,9 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:32",
-      "last_success_at": "2026-12-12 16:00:32",
-      "last_item_at": "2026-12-12 16:00:32",
+      "last_run_at": "2026-12-13 04:18:22",
+      "last_success_at": "2026-12-13 04:18:22",
+      "last_item_at": "2026-12-13 04:18:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4934,7 +4940,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     },
@@ -5170,9 +5177,9 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-12 16:00:32",
-      "last_success_at": "2026-12-12 16:00:32",
-      "last_item_at": "2026-12-12 16:00:32",
+      "last_run_at": "2026-12-13 04:18:22",
+      "last_success_at": "2026-12-13 04:18:22",
+      "last_item_at": "2026-12-13 04:18:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -5382,7 +5389,8 @@
         },
         {
           "t": "2026-12-13T04:00:03.692Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2267
         }
       ]
     }
