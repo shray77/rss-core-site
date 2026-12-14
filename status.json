@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-14T08:00:30.968Z",
+  "generated_at": "2026-12-14T08:44:25.842Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -235,9 +235,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-14 04:00:10",
-      "last_success_at": "2026-12-14 04:00:10",
-      "last_item_at": "2026-12-14 04:00:10",
+      "last_run_at": "2026-12-14 08:44:24",
+      "last_success_at": "2026-12-14 08:44:24",
+      "last_item_at": "2026-12-14 08:44:24",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -450,7 +450,8 @@
         },
         {
           "t": "2026-12-14T08:00:31.262Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 696
         }
       ]
     },
@@ -459,9 +460,9 @@
       "name": "Bing News: фальсифицированные препараты",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-14 04:00:11",
-      "last_success_at": "2026-12-14 04:00:11",
-      "last_item_at": "2026-12-14 00:00:04",
+      "last_run_at": "2026-12-14 08:44:25",
+      "last_success_at": "2026-12-14 08:44:25",
+      "last_item_at": "2026-12-14 08:44:25",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -678,7 +679,8 @@
         },
         {
           "t": "2026-12-14T08:00:31.262Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 674
         }
       ]
     },
@@ -687,9 +689,9 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-14 04:00:11",
-      "last_success_at": "2026-12-14 04:00:11",
-      "last_item_at": "2026-12-14 04:00:11",
+      "last_run_at": "2026-12-14 08:44:24",
+      "last_success_at": "2026-12-14 08:44:24",
+      "last_item_at": "2026-12-14 08:44:24",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -907,7 +909,8 @@
         },
         {
           "t": "2026-12-14T08:00:31.262Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 528
         }
       ]
     },
@@ -1814,9 +1817,9 @@
       "name": "Bing News (world): lumpy skin disease outbreaks",
       "enabled": 1,
       "interval_minutes": 360,
-      "last_run_at": "2026-12-14 02:00:02",
-      "last_success_at": "2026-12-14 02:00:02",
-      "last_item_at": "2026-12-14 02:00:02",
+      "last_run_at": "2026-12-14 08:44:23",
+      "last_success_at": "2026-12-14 08:44:23",
+      "last_item_at": "2026-12-14 08:44:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2025,7 +2028,8 @@
         },
         {
           "t": "2026-12-14T08:00:31.262Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 541
         }
       ]
     },
@@ -4495,20 +4499,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-14 04:00:10",
-      "last_success_at": "2026-12-13 22:00:13",
-      "last_item_at": "2026-12-13 22:00:13",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43180986,43180571,43180202,43180057,43179832,43178036,43177972,43177344,43176285,43176099,43176079,43175997&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 693,
+      "last_run_at": "2026-12-14 08:44:23",
+      "last_success_at": "2026-12-14 08:44:23",
+      "last_item_at": "2026-12-14 08:44:23",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 695,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-10T14:00:03.437Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-10T16:00:57.656Z",
           "s": "ok",
@@ -4727,6 +4727,11 @@
           "t": "2026-12-14T08:00:31.262Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-14T08:44:26.123Z",
+          "s": "ok",
+          "ms": 3304
         }
       ]
     },
