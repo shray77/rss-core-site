@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-15T06:00:05.394Z",
+  "generated_at": "2026-12-15T06:31:16.578Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -236,9 +236,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-15 02:00:25",
-      "last_success_at": "2026-12-15 02:00:25",
-      "last_item_at": "2026-12-15 02:00:25",
+      "last_run_at": "2026-12-15 06:31:16",
+      "last_success_at": "2026-12-15 06:31:16",
+      "last_item_at": "2026-12-15 06:31:16",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -452,7 +452,8 @@
         },
         {
           "t": "2026-12-15T06:00:05.796Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 525
         }
       ]
     },
@@ -1820,9 +1821,9 @@
       "name": "Bing News (world): lumpy skin disease outbreaks",
       "enabled": 1,
       "interval_minutes": 360,
-      "last_run_at": "2026-12-15 00:00:02",
-      "last_success_at": "2026-12-15 00:00:02",
-      "last_item_at": "2026-12-15 00:00:02",
+      "last_run_at": "2026-12-15 06:31:10",
+      "last_success_at": "2026-12-15 06:31:10",
+      "last_item_at": "2026-12-15 06:31:10",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2032,7 +2033,8 @@
         },
         {
           "t": "2026-12-15T06:00:05.796Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -2041,8 +2043,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-15 02:00:24",
-      "last_success_at": "2026-12-15 02:00:24",
+      "last_run_at": "2026-12-15 06:31:15",
+      "last_success_at": "2026-12-15 06:31:15",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2257,7 +2259,8 @@
         },
         {
           "t": "2026-12-15T06:00:05.796Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 5643
         }
       ]
     },
@@ -4516,13 +4519,13 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-15 02:00:16",
-      "last_success_at": "2026-12-15 02:00:16",
-      "last_item_at": "2026-12-15 02:00:16",
+      "last_run_at": "2026-12-15 06:31:09",
+      "last_success_at": "2026-12-15 06:31:09",
+      "last_item_at": "2026-12-15 06:31:09",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 703,
+      "entries": 706,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4747,7 +4750,8 @@
         },
         {
           "t": "2026-12-15T06:00:05.796Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1016
         }
       ]
     },
