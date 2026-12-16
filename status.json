@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-16T14:00:37.251Z",
+  "generated_at": "2026-12-16T14:12:41.715Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -235,9 +235,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-16 08:01:05",
-      "last_success_at": "2026-12-16 08:01:05",
-      "last_item_at": "2026-12-16 08:01:05",
+      "last_run_at": "2026-12-16 14:12:40",
+      "last_success_at": "2026-12-16 14:12:40",
+      "last_item_at": "2026-12-16 14:12:40",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -451,7 +451,8 @@
         },
         {
           "t": "2026-12-16T14:00:37.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 818
         }
       ]
     },
@@ -688,13 +689,13 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-16 10:00:02",
-      "last_success_at": "2026-12-16 10:00:02",
-      "last_item_at": "2026-12-16 10:00:02",
+      "last_run_at": "2026-12-16 14:12:41",
+      "last_success_at": "2026-12-16 14:12:41",
+      "last_item_at": "2026-12-16 14:12:41",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 666,
+      "entries": 670,
       "stale": false,
       "error_code": null,
       "history": [
@@ -908,7 +909,8 @@
         },
         {
           "t": "2026-12-16T14:00:37.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 859
         }
       ]
     },
@@ -2934,21 +2936,16 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:32",
-      "last_item_at": "2026-12-15 12:00:32",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
+      "last_run_at": "2026-12-16 14:12:38",
+      "last_success_at": "2026-12-16 14:12:38",
+      "last_item_at": "2026-12-16 14:12:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
       "entries": 95,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -3154,6 +3151,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -3162,21 +3164,16 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:32",
-      "last_item_at": "2026-12-15 12:00:32",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
+      "last_run_at": "2026-12-16 14:12:38",
+      "last_success_at": "2026-12-16 14:12:38",
+      "last_item_at": "2026-12-16 14:12:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
       "entries": 23,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -3376,6 +3373,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -3384,21 +3386,16 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-14 22:00:41",
-      "last_item_at": "2026-12-14 22:00:41",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 2,
-      "entries": 233,
+      "last_run_at": "2026-12-16 14:12:39",
+      "last_success_at": "2026-12-16 14:12:39",
+      "last_item_at": "2026-12-16 14:12:39",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 239,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -3604,6 +3601,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -3612,21 +3614,16 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:31",
-      "last_item_at": "2026-12-15 12:00:31",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 266,
+      "last_run_at": "2026-12-16 14:12:39",
+      "last_success_at": "2026-12-16 14:12:39",
+      "last_item_at": "2026-12-16 14:12:39",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 272,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -3832,6 +3829,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -3840,21 +3842,16 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:06",
-      "last_success_at": "2026-12-14 22:00:39",
-      "last_item_at": "2026-12-14 22:00:39",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20anesthesia%20OR%20analgesia&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 2,
-      "entries": 360,
+      "last_run_at": "2026-12-16 14:12:37",
+      "last_success_at": "2026-12-16 14:12:37",
+      "last_item_at": "2026-12-16 14:12:37",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 365,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T18:00:23.214Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-12T20:00:24.980Z",
           "s": "err",
@@ -4077,6 +4074,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -4085,21 +4087,16 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:32",
-      "last_item_at": "2026-12-15 12:00:32",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 97,
+      "last_run_at": "2026-12-16 14:12:39",
+      "last_success_at": "2026-12-16 14:12:39",
+      "last_item_at": "2026-12-16 14:12:39",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 102,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -4299,6 +4296,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -4786,21 +4788,16 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:31",
-      "last_item_at": "2026-12-15 12:00:31",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 195,
+      "last_run_at": "2026-12-16 14:12:38",
+      "last_success_at": "2026-12-16 14:12:38",
+      "last_item_at": "2026-12-16 14:12:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 201,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -5018,6 +5015,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     },
@@ -5254,21 +5256,16 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 02:00:34",
-      "last_success_at": "2026-12-15 12:00:31",
-      "last_item_at": "2026-12-15 12:00:31",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43187621,43187453,43187118,43187110,43186698,43186593,43189520,43189387,43189330,43189048,43189032,43188382,43190637,43189885,43188360,43187967,43182566,43181545,43191890,43189069,43189038,43187976,43187975,43186455,43175823,43159629,43142515,43126155,43108093,43106944,43100950,43186995,43186993,43181737,43177476,43177422,43176291,43175864,43170536,43189055,43172775,43164237,43160369,43160367&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 316,
+      "last_run_at": "2026-12-16 14:12:38",
+      "last_success_at": "2026-12-16 14:12:38",
+      "last_item_at": "2026-12-16 14:12:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 322,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-12T16:00:34.248Z",
-          "s": "ok",
-          "ms": 2756
-        },
         {
           "t": "2026-12-12T18:00:23.214Z",
           "s": "ok"
@@ -5480,6 +5477,11 @@
           "t": "2026-12-16T14:00:37.483Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-16T14:12:41.984Z",
+          "s": "ok",
+          "ms": 2938
         }
       ]
     }
