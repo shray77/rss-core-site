@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-17T02:00:10.707Z",
+  "generated_at": "2026-12-17T02:46:20.783Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -236,9 +236,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-16 22:00:55",
-      "last_success_at": "2026-12-16 22:00:55",
-      "last_item_at": "2026-12-16 22:00:55",
+      "last_run_at": "2026-12-17 02:46:20",
+      "last_success_at": "2026-12-17 02:46:20",
+      "last_item_at": "2026-12-17 02:46:20",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -452,7 +452,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 505
         }
       ]
     },
@@ -2268,12 +2269,12 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-16 22:00:38",
+      "last_run_at": "2026-12-17 02:46:20",
       "last_success_at": "2026-12-16 14:00:16",
       "last_item_at": "2026-12-16 14:00:16",
       "last_status": "error",
       "last_error": "HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(SRC%3APPR)%20AND%20(veterinary%20OR%20%22animal%20health%22%20OR%20livestock%20OR%20%22companion%20animal%22%20OR%20poultry%20OR%20swine%20OR%20cattle%20OR%20%22animal%20welfare%22)&format=json&pageSize=12&sort=P_PDATE_D%20desc&resultType=core",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "entries": 350,
       "stale": false,
       "error_code": "server",
@@ -2937,9 +2938,9 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:38",
-      "last_success_at": "2026-12-16 14:12:38",
-      "last_item_at": "2026-12-16 14:12:38",
+      "last_run_at": "2026-12-17 02:46:09",
+      "last_success_at": "2026-12-17 02:46:09",
+      "last_item_at": "2026-12-17 02:46:09",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3155,7 +3156,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -3164,9 +3166,9 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:38",
-      "last_success_at": "2026-12-16 14:12:38",
-      "last_item_at": "2026-12-16 14:12:38",
+      "last_run_at": "2026-12-17 02:46:09",
+      "last_success_at": "2026-12-17 02:46:09",
+      "last_item_at": "2026-12-17 02:46:09",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3376,7 +3378,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -3385,9 +3388,9 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:39",
-      "last_success_at": "2026-12-16 14:12:39",
-      "last_item_at": "2026-12-16 14:12:39",
+      "last_run_at": "2026-12-17 02:46:10",
+      "last_success_at": "2026-12-17 02:46:10",
+      "last_item_at": "2026-12-17 02:46:10",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3603,7 +3606,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -3612,13 +3616,13 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:39",
-      "last_success_at": "2026-12-16 14:12:39",
-      "last_item_at": "2026-12-16 14:12:39",
+      "last_run_at": "2026-12-17 02:46:10",
+      "last_success_at": "2026-12-17 02:46:10",
+      "last_item_at": "2026-12-17 02:46:10",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 272,
+      "entries": 273,
       "stale": false,
       "error_code": null,
       "history": [
@@ -3830,7 +3834,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -3839,13 +3844,13 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:37",
-      "last_success_at": "2026-12-16 14:12:37",
-      "last_item_at": "2026-12-16 14:12:37",
+      "last_run_at": "2026-12-17 02:46:08",
+      "last_success_at": "2026-12-17 02:46:08",
+      "last_item_at": "2026-12-17 02:46:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 365,
+      "entries": 370,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4069,7 +4074,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -4078,9 +4084,9 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:39",
-      "last_success_at": "2026-12-16 14:12:39",
-      "last_item_at": "2026-12-16 14:12:39",
+      "last_run_at": "2026-12-17 02:46:10",
+      "last_success_at": "2026-12-17 02:46:10",
+      "last_item_at": "2026-12-17 02:46:10",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4290,7 +4296,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -4772,9 +4779,9 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:38",
-      "last_success_at": "2026-12-16 14:12:38",
-      "last_item_at": "2026-12-16 14:12:38",
+      "last_run_at": "2026-12-17 02:46:09",
+      "last_success_at": "2026-12-17 02:46:09",
+      "last_item_at": "2026-12-17 02:46:09",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -5002,7 +5009,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -5235,13 +5243,13 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-16 14:12:38",
-      "last_success_at": "2026-12-16 14:12:38",
-      "last_item_at": "2026-12-16 14:12:38",
+      "last_run_at": "2026-12-17 02:46:09",
+      "last_success_at": "2026-12-17 02:46:09",
+      "last_item_at": "2026-12-17 02:46:09",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 322,
+      "entries": 324,
       "stale": false,
       "error_code": null,
       "history": [
@@ -5459,7 +5467,8 @@
         },
         {
           "t": "2026-12-17T02:00:11.057Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     }
