@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-19T13:08:23.586Z",
+  "generated_at": "2026-12-19T14:00:07.728Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -2725,13 +2725,13 @@
       "name": "PubMed: antimicrobial resistance in animals",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-19 01:13:10",
-      "last_success_at": "2026-12-19 01:13:10",
-      "last_item_at": "2026-12-19 01:13:10",
+      "last_run_at": "2026-12-19 14:00:06",
+      "last_success_at": "2026-12-19 14:00:06",
+      "last_item_at": "2026-12-19 14:00:06",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 365,
+      "entries": 366,
       "stale": false,
       "error_code": null,
       "history": [
@@ -2938,7 +2938,8 @@
         },
         {
           "t": "2026-12-19T13:08:23.777Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 353
         }
       ]
     },
@@ -4325,9 +4326,9 @@
       "name": "PubMed: veterinary diagnostic imaging",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-19 01:13:10",
-      "last_success_at": "2026-12-19 01:13:10",
-      "last_item_at": "2026-12-19 01:13:10",
+      "last_run_at": "2026-12-19 14:00:06",
+      "last_success_at": "2026-12-19 14:00:06",
+      "last_item_at": "2026-12-19 14:00:06",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4532,7 +4533,8 @@
         },
         {
           "t": "2026-12-19T13:08:23.777Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 353
         }
       ]
     },
@@ -5005,9 +5007,9 @@
       "name": "PubMed: veterinary parasitology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-19 01:13:09",
-      "last_success_at": "2026-12-19 01:13:09",
-      "last_item_at": "2026-12-19 01:13:09",
+      "last_run_at": "2026-12-19 14:00:05",
+      "last_success_at": "2026-12-19 14:00:05",
+      "last_item_at": "2026-12-19 14:00:05",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -5218,7 +5220,8 @@
         },
         {
           "t": "2026-12-19T13:08:23.777Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 353
         }
       ]
     },
