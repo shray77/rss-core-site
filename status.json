@@ -1,15 +1,15 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-20T16:00:16.474Z",
+  "generated_at": "2026-12-20T16:04:58.574Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
       "name": "Bing News: вспышки АЧС",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-20 12:00:02",
-      "last_success_at": "2026-12-20 12:00:02",
-      "last_item_at": "2026-12-20 12:00:02",
+      "last_run_at": "2026-12-20 16:04:58",
+      "last_success_at": "2026-12-20 16:04:58",
+      "last_item_at": "2026-12-20 16:04:58",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -228,7 +228,8 @@
         },
         {
           "t": "2026-12-20T16:00:17.006Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 503
         }
       ]
     },
@@ -2731,13 +2732,13 @@
       "name": "PubMed: antimicrobial resistance in animals",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-20 04:00:17",
-      "last_success_at": "2026-12-20 04:00:17",
-      "last_item_at": "2026-12-20 04:00:17",
+      "last_run_at": "2026-12-20 16:04:57",
+      "last_success_at": "2026-12-20 16:04:57",
+      "last_item_at": "2026-12-20 16:04:57",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 366,
+      "entries": 367,
       "stale": false,
       "error_code": null,
       "history": [
@@ -2939,7 +2940,8 @@
         },
         {
           "t": "2026-12-20T16:00:17.006Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 4511
         }
       ]
     },
@@ -4286,20 +4288,16 @@
       "name": "PubMed: veterinary diagnostic imaging",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-20 04:00:13",
-      "last_success_at": "2026-12-19 14:00:06",
-      "last_item_at": "2026-12-19 14:00:06",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20diagnostic%20imaging&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 217,
+      "last_run_at": "2026-12-20 16:04:57",
+      "last_success_at": "2026-12-20 16:04:57",
+      "last_item_at": "2026-12-20 16:04:57",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 219,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-16T18:00:03.880Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-16T20:00:13.234Z",
           "s": "ok",
@@ -4500,6 +4498,11 @@
           "t": "2026-12-20T16:00:17.006Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-20T16:04:58.899Z",
+          "s": "ok",
+          "ms": 4511
         }
       ]
     },
@@ -4964,20 +4967,16 @@
       "name": "PubMed: veterinary parasitology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-20 04:00:06",
-      "last_success_at": "2026-12-19 14:00:05",
-      "last_item_at": "2026-12-19 14:00:05",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20parasitology&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
+      "last_run_at": "2026-12-20 16:04:57",
+      "last_success_at": "2026-12-20 16:04:57",
+      "last_item_at": "2026-12-20 16:04:57",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
       "entries": 351,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-16T18:00:03.880Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-16T20:00:13.234Z",
           "s": "ok",
@@ -5184,6 +5183,11 @@
           "t": "2026-12-20T16:00:17.006Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-20T16:04:58.899Z",
+          "s": "ok",
+          "ms": 4511
         }
       ]
     },
