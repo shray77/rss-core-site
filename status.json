@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-20T10:00:25.677Z",
+  "generated_at": "2026-12-20T10:45:12.696Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -237,13 +237,13 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:00:18",
-      "last_success_at": "2026-12-20 04:00:18",
-      "last_item_at": "2026-12-20 04:00:18",
+      "last_run_at": "2026-12-20 10:44:46",
+      "last_success_at": "2026-12-20 10:44:46",
+      "last_item_at": "2026-12-20 10:44:46",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 958,
+      "entries": 969,
       "stale": false,
       "error_code": null,
       "history": [
@@ -454,7 +454,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 588
         }
       ]
     },
@@ -463,9 +464,9 @@
       "name": "Bing News: фальсифицированные препараты",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-20 06:00:04",
-      "last_success_at": "2026-12-20 06:00:04",
-      "last_item_at": "2026-12-20 06:00:04",
+      "last_run_at": "2026-12-20 10:45:12",
+      "last_success_at": "2026-12-20 10:45:12",
+      "last_item_at": "2026-12-20 10:45:12",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -684,7 +685,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 522
         }
       ]
     },
@@ -693,13 +695,13 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-20 06:00:03",
-      "last_success_at": "2026-12-20 06:00:03",
-      "last_item_at": "2026-12-20 06:00:03",
+      "last_run_at": "2026-12-20 10:45:11",
+      "last_success_at": "2026-12-20 10:45:11",
+      "last_item_at": "2026-12-20 10:45:11",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 676,
+      "entries": 677,
       "stale": false,
       "error_code": null,
       "history": [
@@ -915,7 +917,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 579
         }
       ]
     },
@@ -924,9 +927,9 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:00:18",
-      "last_success_at": "2026-12-20 04:00:18",
-      "last_item_at": "2026-12-20 04:00:18",
+      "last_run_at": "2026-12-20 10:44:45",
+      "last_success_at": "2026-12-20 10:44:45",
+      "last_item_at": "2026-12-20 10:44:45",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1141,7 +1144,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 575
         }
       ]
     },
@@ -1150,9 +1154,9 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:49:15",
-      "last_success_at": "2026-12-20 04:49:15",
-      "last_item_at": "2026-12-20 04:49:15",
+      "last_run_at": "2026-12-20 10:44:47",
+      "last_success_at": "2026-12-20 10:44:47",
+      "last_item_at": "2026-12-20 10:44:47",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1367,7 +1371,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 625
         }
       ]
     },
@@ -1376,9 +1381,9 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:00:20",
-      "last_success_at": "2026-12-20 04:00:20",
-      "last_item_at": "2026-12-20 04:00:20",
+      "last_run_at": "2026-12-20 10:44:47",
+      "last_success_at": "2026-12-20 10:44:47",
+      "last_item_at": "2026-12-20 10:44:47",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1593,7 +1598,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 553
         }
       ]
     },
@@ -1602,13 +1608,13 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:00:19",
-      "last_success_at": "2026-12-20 04:00:19",
-      "last_item_at": "2026-12-20 04:00:19",
+      "last_run_at": "2026-12-20 10:44:46",
+      "last_success_at": "2026-12-20 10:44:46",
+      "last_item_at": "2026-12-20 10:44:46",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 779,
+      "entries": 780,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1819,7 +1825,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 587
         }
       ]
     },
@@ -2050,8 +2057,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:49:18",
-      "last_success_at": "2026-12-20 04:49:18",
+      "last_run_at": "2026-12-20 10:45:11",
+      "last_success_at": "2026-12-20 10:45:11",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2271,7 +2278,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 14096
         }
       ]
     },
@@ -2280,20 +2288,16 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:49:17",
+      "last_run_at": "2026-12-20 10:44:57",
       "last_success_at": "2026-12-20 04:49:17",
       "last_item_at": "2026-12-20 04:49:17",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(SRC%3APPR)%20AND%20(veterinary%20OR%20%22animal%20health%22%20OR%20livestock%20OR%20%22companion%20animal%22%20OR%20poultry%20OR%20swine%20OR%20cattle%20OR%20%22animal%20welfare%22)&format=json&pageSize=12&sort=P_PDATE_D%20desc&resultType=core",
+      "consecutive_failures": 1,
       "entries": 381,
       "stale": false,
-      "error_code": null,
+      "error_code": "server",
       "history": [
-        {
-          "t": "2026-12-16T12:00:02.872Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-16T14:00:37.483Z",
           "s": "ok",
@@ -2503,6 +2507,11 @@
         {
           "t": "2026-12-20T10:00:25.888Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-20T10:45:13.061Z",
+          "s": "err",
+          "e": "server"
         }
       ]
     },
@@ -4497,13 +4506,13 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-20 04:00:17",
-      "last_success_at": "2026-12-20 04:00:17",
-      "last_item_at": "2026-12-20 04:00:17",
+      "last_run_at": "2026-12-20 10:44:44",
+      "last_success_at": "2026-12-20 10:44:44",
+      "last_item_at": "2026-12-20 10:44:44",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 765,
+      "entries": 770,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4723,7 +4732,8 @@
         },
         {
           "t": "2026-12-20T10:00:25.888Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 792
         }
       ]
     },
