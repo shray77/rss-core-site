@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-23T09:02:56.831Z",
+  "generated_at": "2026-12-23T10:00:15.029Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -2718,13 +2718,13 @@
       "name": "PubMed: antimicrobial resistance in animals",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-22 21:53:48",
-      "last_success_at": "2026-12-22 21:53:48",
-      "last_item_at": "2026-12-22 21:53:48",
+      "last_run_at": "2026-12-23 10:00:14",
+      "last_success_at": "2026-12-23 10:00:14",
+      "last_item_at": "2026-12-23 10:00:14",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 379,
+      "entries": 381,
       "stale": false,
       "error_code": null,
       "history": [
@@ -2931,7 +2931,8 @@
         },
         {
           "t": "2026-12-23T09:02:57.140Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2358
         }
       ]
     },
@@ -4270,9 +4271,9 @@
       "name": "PubMed: veterinary diagnostic imaging",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-22 21:53:49",
-      "last_success_at": "2026-12-22 21:53:49",
-      "last_item_at": "2026-12-22 21:53:49",
+      "last_run_at": "2026-12-23 10:00:14",
+      "last_success_at": "2026-12-23 10:00:14",
+      "last_item_at": "2026-12-23 10:00:14",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4489,7 +4490,8 @@
         },
         {
           "t": "2026-12-23T09:02:57.140Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 2358
         }
       ]
     },
@@ -4949,21 +4951,16 @@
       "name": "PubMed: veterinary parasitology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-22 21:53:48",
+      "last_run_at": "2026-12-23 10:00:10",
       "last_success_at": "2026-12-22 21:53:48",
       "last_item_at": "2026-12-22 21:53:48",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20parasitology&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 1,
       "entries": 351,
       "stale": false,
-      "error_code": null,
+      "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-19T13:08:23.777Z",
-          "s": "ok",
-          "ms": 353
-        },
         {
           "t": "2026-12-19T16:00:03.938Z",
           "s": "ok"
@@ -5169,6 +5166,11 @@
         {
           "t": "2026-12-23T09:02:57.140Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-23T10:00:15.236Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
