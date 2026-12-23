@@ -1,15 +1,15 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-23T02:02:31.518Z",
+  "generated_at": "2026-12-23T02:12:28.592Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
       "name": "Bing News: вспышки АЧС",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-22 22:00:02",
-      "last_success_at": "2026-12-22 22:00:02",
-      "last_item_at": "2026-12-22 22:00:02",
+      "last_run_at": "2026-12-23 02:12:28",
+      "last_success_at": "2026-12-23 02:12:28",
+      "last_item_at": "2026-12-23 02:12:28",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -227,7 +227,8 @@
         },
         {
           "t": "2026-12-23T02:02:31.760Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 512
         }
       ]
     },
@@ -463,9 +464,9 @@
       "name": "Bing News: фальсифицированные препараты",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-22 22:00:01",
-      "last_success_at": "2026-12-22 22:00:01",
-      "last_item_at": "2026-12-22 22:00:01",
+      "last_run_at": "2026-12-23 02:12:27",
+      "last_success_at": "2026-12-23 02:12:27",
+      "last_item_at": "2026-12-23 02:12:27",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -684,7 +685,8 @@
         },
         {
           "t": "2026-12-23T02:02:31.760Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 546
         }
       ]
     },
@@ -693,9 +695,9 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-22 22:00:02",
-      "last_success_at": "2026-12-22 22:00:02",
-      "last_item_at": "2026-12-22 22:00:02",
+      "last_run_at": "2026-12-23 02:12:27",
+      "last_success_at": "2026-12-23 02:12:27",
+      "last_item_at": "2026-12-23 02:12:27",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -915,7 +917,8 @@
         },
         {
           "t": "2026-12-23T02:02:31.760Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 492
         }
       ]
     },
