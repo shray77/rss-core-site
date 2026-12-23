@@ -1,15 +1,15 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-23T21:31:36.814Z",
+  "generated_at": "2026-12-23T22:00:03.276Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
       "name": "Bing News: вспышки АЧС",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-23 16:00:06",
-      "last_success_at": "2026-12-23 16:00:06",
-      "last_item_at": "2026-12-23 16:00:06",
+      "last_run_at": "2026-12-23 22:00:02",
+      "last_success_at": "2026-12-23 22:00:02",
+      "last_item_at": "2026-12-23 22:00:02",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -225,7 +225,8 @@
         },
         {
           "t": "2026-12-23T21:31:37.114Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 811
         }
       ]
     },
