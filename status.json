@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-24T08:00:05.560Z",
+  "generated_at": "2026-12-24T08:44:35.621Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -2937,13 +2937,13 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:18",
-      "last_success_at": "2026-12-23 20:00:18",
-      "last_item_at": "2026-12-23 20:00:18",
+      "last_run_at": "2026-12-24 08:44:32",
+      "last_success_at": "2026-12-24 08:44:32",
+      "last_item_at": "2026-12-24 08:44:32",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 100,
+      "entries": 101,
       "stale": false,
       "error_code": null,
       "history": [
@@ -3150,7 +3150,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -3159,13 +3160,13 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:20",
-      "last_success_at": "2026-12-23 20:00:20",
-      "last_item_at": "2026-12-23 20:00:20",
+      "last_run_at": "2026-12-24 08:44:34",
+      "last_success_at": "2026-12-24 08:44:34",
+      "last_item_at": "2026-12-24 08:44:34",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 25,
+      "entries": 26,
       "stale": false,
       "error_code": null,
       "history": [
@@ -3378,7 +3379,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -3387,13 +3389,13 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:21",
-      "last_success_at": "2026-12-23 20:00:21",
-      "last_item_at": "2026-12-23 20:00:21",
+      "last_run_at": "2026-12-24 08:44:34",
+      "last_success_at": "2026-12-24 08:44:34",
+      "last_item_at": "2026-12-24 08:44:34",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 268,
+      "entries": 270,
       "stale": false,
       "error_code": null,
       "history": [
@@ -3600,7 +3602,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -3609,13 +3612,13 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:21",
-      "last_success_at": "2026-12-23 20:00:21",
-      "last_item_at": "2026-12-23 20:00:21",
+      "last_run_at": "2026-12-24 08:44:34",
+      "last_success_at": "2026-12-24 08:44:34",
+      "last_item_at": "2026-12-24 08:44:34",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 289,
+      "entries": 290,
       "stale": false,
       "error_code": null,
       "history": [
@@ -3816,7 +3819,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -3825,13 +3829,13 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:22",
-      "last_success_at": "2026-12-23 20:00:22",
-      "last_item_at": "2026-12-23 20:00:22",
+      "last_run_at": "2026-12-24 08:44:35",
+      "last_success_at": "2026-12-24 08:44:35",
+      "last_item_at": "2026-12-24 08:44:35",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 419,
+      "entries": 424,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4032,7 +4036,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -4041,13 +4046,13 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:18",
-      "last_success_at": "2026-12-23 20:00:18",
-      "last_item_at": "2026-12-23 20:00:18",
+      "last_run_at": "2026-12-24 08:44:33",
+      "last_success_at": "2026-12-24 08:44:33",
+      "last_item_at": "2026-12-24 08:44:33",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 114,
+      "entries": 115,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4266,7 +4271,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -4735,13 +4741,13 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:19",
-      "last_success_at": "2026-12-23 20:00:19",
-      "last_item_at": "2026-12-23 20:00:19",
+      "last_run_at": "2026-12-24 08:44:33",
+      "last_success_at": "2026-12-24 08:44:33",
+      "last_item_at": "2026-12-24 08:44:33",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 216,
+      "entries": 217,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4948,7 +4954,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     },
@@ -5187,13 +5194,13 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-23 20:00:19",
-      "last_success_at": "2026-12-23 20:00:19",
-      "last_item_at": "2026-12-23 20:00:19",
+      "last_run_at": "2026-12-24 08:44:33",
+      "last_success_at": "2026-12-24 08:44:33",
+      "last_item_at": "2026-12-24 08:44:33",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 362,
+      "entries": 364,
       "stale": false,
       "error_code": null,
       "history": [
@@ -5400,7 +5407,8 @@
         },
         {
           "t": "2026-12-24T08:00:05.780Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 521
         }
       ]
     }
