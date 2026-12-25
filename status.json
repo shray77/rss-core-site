@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-25T01:44:47.671Z",
+  "generated_at": "2026-12-25T04:00:21.815Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -17,11 +17,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok",
-          "ms": 567
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -226,6 +221,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -234,9 +233,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-24 22:00:02",
-      "last_success_at": "2026-12-24 22:00:02",
-      "last_item_at": "2026-12-24 22:00:02",
+      "last_run_at": "2026-12-25 04:00:20",
+      "last_success_at": "2026-12-25 04:00:20",
+      "last_item_at": "2026-12-25 04:00:20",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -244,10 +243,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -452,6 +447,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok",
+          "ms": 508
         }
       ]
     },
@@ -470,11 +470,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok",
-          "ms": 605
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -680,6 +675,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -698,10 +697,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok",
@@ -909,6 +904,10 @@
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok",
           "ms": 611
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -917,9 +916,9 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-24 22:00:02",
-      "last_success_at": "2026-12-24 22:00:02",
-      "last_item_at": "2026-12-24 22:00:02",
+      "last_run_at": "2026-12-25 04:00:19",
+      "last_success_at": "2026-12-25 04:00:19",
+      "last_item_at": "2026-12-25 04:00:19",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -927,10 +926,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -1135,6 +1130,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok",
+          "ms": 593
         }
       ]
     },
@@ -1153,10 +1153,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -1361,6 +1357,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -1369,20 +1369,16 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-24 22:00:04",
-      "last_success_at": "2026-12-24 22:00:04",
-      "last_item_at": "2026-12-24 22:00:04",
+      "last_run_at": "2026-12-25 04:00:21",
+      "last_success_at": "2026-12-25 04:00:21",
+      "last_item_at": "2026-12-25 04:00:21",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 832,
+      "entries": 833,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -1587,6 +1583,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok",
+          "ms": 600
         }
       ]
     },
@@ -1595,20 +1596,16 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-24 22:00:03",
-      "last_success_at": "2026-12-24 22:00:03",
-      "last_item_at": "2026-12-24 22:00:03",
+      "last_run_at": "2026-12-25 04:00:20",
+      "last_success_at": "2026-12-25 04:00:20",
+      "last_item_at": "2026-12-25 04:00:20",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 804,
+      "entries": 805,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -1813,6 +1810,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok",
+          "ms": 583
         }
       ]
     },
@@ -1821,20 +1823,16 @@
       "name": "Bing News (world): lumpy skin disease outbreaks",
       "enabled": 1,
       "interval_minutes": 360,
-      "last_run_at": "2026-12-24 21:28:51",
-      "last_success_at": "2026-12-24 21:28:51",
-      "last_item_at": "2026-12-24 21:28:51",
+      "last_run_at": "2026-12-25 04:00:19",
+      "last_success_at": "2026-12-25 04:00:19",
+      "last_item_at": "2026-12-25 04:00:19",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 591,
+      "entries": 596,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok",
@@ -2035,6 +2033,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok",
+          "ms": 1126
         }
       ]
     },
@@ -2053,11 +2056,6 @@
       "stale": true,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "stale",
-          "ms": 4228
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "stale"
@@ -2261,6 +2259,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "stale"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "stale"
         }
       ]
     },
@@ -2279,10 +2281,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -2487,6 +2485,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -2505,10 +2507,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -2696,6 +2694,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -2704,20 +2706,16 @@
       "name": "PubMed: antimicrobial resistance in animals",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-24 14:00:22",
+      "last_run_at": "2026-12-25 04:00:13",
       "last_success_at": "2026-12-24 14:00:22",
       "last_item_at": "2026-12-24 14:00:22",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=antimicrobial%20resistance%20animals&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 1,
       "entries": 388,
       "stale": false,
-      "error_code": null,
+      "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "err",
@@ -2918,6 +2916,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -2936,10 +2939,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -3139,6 +3138,10 @@
         },
         {
           "t": "2026-12-25T01:44:47.947Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
           "s": "ok"
         }
       ]
@@ -3159,10 +3162,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
         },
@@ -3367,6 +3366,10 @@
         },
         {
           "t": "2026-12-25T01:44:47.947Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
           "s": "ok"
         }
       ]
@@ -3387,10 +3390,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
         },
@@ -3589,6 +3588,10 @@
         },
         {
           "t": "2026-12-25T01:44:47.947Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
           "s": "ok"
         }
       ]
@@ -3609,10 +3612,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
         },
@@ -3805,6 +3804,10 @@
         },
         {
           "t": "2026-12-25T01:44:47.947Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
           "s": "ok"
         }
       ]
@@ -3825,10 +3828,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
         },
@@ -4022,6 +4021,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -4040,10 +4043,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -4256,6 +4255,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -4264,20 +4267,16 @@
       "name": "PubMed: veterinary diagnostic imaging",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-24 14:00:17",
+      "last_run_at": "2026-12-25 04:00:09",
       "last_success_at": "2026-12-24 00:00:17",
       "last_item_at": "2026-12-24 00:00:17",
       "last_status": "error",
       "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20diagnostic%20imaging&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "entries": 228,
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "err",
@@ -4484,6 +4483,11 @@
           "t": "2026-12-25T01:44:47.947Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -4502,10 +4506,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -4717,6 +4717,10 @@
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok",
           "ms": 1413
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -4735,10 +4739,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -4939,6 +4939,10 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "ok"
         }
       ]
     },
@@ -4947,21 +4951,16 @@
       "name": "PubMed: veterinary parasitology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-24 14:00:22",
+      "last_run_at": "2026-12-25 04:00:17",
       "last_success_at": "2026-12-24 14:00:22",
       "last_item_at": "2026-12-24 14:00:22",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20parasitology&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 1,
       "entries": 351,
       "stale": false,
-      "error_code": null,
+      "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-21T06:00:17.629Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-21T08:00:16.774Z",
           "s": "err",
@@ -5167,6 +5166,11 @@
         {
           "t": "2026-12-25T01:44:47.947Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -5185,10 +5189,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T04:00:08.464Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T06:00:17.629Z",
           "s": "ok"
@@ -5388,6 +5388,10 @@
         },
         {
           "t": "2026-12-25T01:44:47.947Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-25T04:00:22.103Z",
           "s": "ok"
         }
       ]
