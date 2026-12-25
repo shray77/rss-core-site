@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-25T08:00:02.142Z",
+  "generated_at": "2026-12-25T08:55:01.648Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -234,9 +234,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 04:00:20",
-      "last_success_at": "2026-12-25 04:00:20",
-      "last_item_at": "2026-12-25 04:00:20",
+      "last_run_at": "2026-12-25 08:55:00",
+      "last_success_at": "2026-12-25 08:55:00",
+      "last_item_at": "2026-12-25 08:55:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -451,7 +451,8 @@
         },
         {
           "t": "2026-12-25T08:00:02.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 455
         }
       ]
     },
@@ -916,13 +917,13 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 04:00:19",
-      "last_success_at": "2026-12-25 04:00:19",
-      "last_item_at": "2026-12-25 04:00:19",
+      "last_run_at": "2026-12-25 08:55:00",
+      "last_success_at": "2026-12-25 08:55:00",
+      "last_item_at": "2026-12-25 08:55:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 408,
+      "entries": 409,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1133,7 +1134,8 @@
         },
         {
           "t": "2026-12-25T08:00:02.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 524
         }
       ]
     },
@@ -1368,9 +1370,9 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 04:00:21",
-      "last_success_at": "2026-12-25 04:00:21",
-      "last_item_at": "2026-12-25 04:00:21",
+      "last_run_at": "2026-12-25 08:55:01",
+      "last_success_at": "2026-12-25 08:55:01",
+      "last_item_at": "2026-12-25 08:55:01",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1585,7 +1587,8 @@
         },
         {
           "t": "2026-12-25T08:00:02.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 461
         }
       ]
     },
@@ -1594,9 +1597,9 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 04:00:20",
-      "last_success_at": "2026-12-25 04:00:20",
-      "last_item_at": "2026-12-25 04:00:20",
+      "last_run_at": "2026-12-25 08:55:00",
+      "last_success_at": "2026-12-25 08:55:00",
+      "last_item_at": "2026-12-25 08:55:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1811,7 +1814,8 @@
         },
         {
           "t": "2026-12-25T08:00:02.483Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 441
         }
       ]
     },
