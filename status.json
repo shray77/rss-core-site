@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-25T16:00:06.236Z",
+  "generated_at": "2026-12-25T16:29:41.745Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -1145,13 +1145,13 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 12:00:08",
-      "last_success_at": "2026-12-25 12:00:08",
-      "last_item_at": "2026-12-25 12:00:08",
+      "last_run_at": "2026-12-25 16:29:39",
+      "last_success_at": "2026-12-25 16:29:39",
+      "last_item_at": "2026-12-25 16:29:39",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 1068,
+      "entries": 1069,
       "stale": false,
       "error_code": null,
       "history": [
@@ -1362,7 +1362,8 @@
         },
         {
           "t": "2026-12-25T16:00:06.526Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 472
         }
       ]
     },
@@ -2047,8 +2048,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 12:00:10",
-      "last_success_at": "2026-12-25 12:00:10",
+      "last_run_at": "2026-12-25 16:29:40",
+      "last_success_at": "2026-12-25 16:29:40",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2263,7 +2264,8 @@
         },
         {
           "t": "2026-12-25T16:00:06.526Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 1120
         }
       ]
     },
@@ -2272,9 +2274,9 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 12:00:11",
-      "last_success_at": "2026-12-25 12:00:11",
-      "last_item_at": "2026-12-25 12:00:11",
+      "last_run_at": "2026-12-25 16:29:41",
+      "last_success_at": "2026-12-25 16:29:41",
+      "last_item_at": "2026-12-25 16:29:41",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2489,7 +2491,8 @@
         },
         {
           "t": "2026-12-25T16:00:06.526Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1089
         }
       ]
     },
@@ -2707,21 +2710,16 @@
       "name": "PubMed: antimicrobial resistance in animals",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-25 04:00:13",
-      "last_success_at": "2026-12-24 14:00:22",
-      "last_item_at": "2026-12-24 14:00:22",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=antimicrobial%20resistance%20animals&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 388,
+      "last_run_at": "2026-12-25 16:29:38",
+      "last_success_at": "2026-12-25 16:29:38",
+      "last_item_at": "2026-12-25 16:29:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 393,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T18:00:10.449Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-21T19:56:24.570Z",
           "s": "ok",
@@ -2922,6 +2920,11 @@
           "t": "2026-12-25T16:00:06.526Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-25T16:29:41.895Z",
+          "s": "ok",
+          "ms": 165
         }
       ]
     },
@@ -4268,21 +4271,16 @@
       "name": "PubMed: veterinary diagnostic imaging",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-25 04:00:09",
-      "last_success_at": "2026-12-24 00:00:17",
-      "last_item_at": "2026-12-24 00:00:17",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20diagnostic%20imaging&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 2,
-      "entries": 228,
+      "last_run_at": "2026-12-25 16:29:37",
+      "last_success_at": "2026-12-25 16:29:37",
+      "last_item_at": "2026-12-25 16:29:37",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 231,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T18:00:10.449Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-21T19:56:24.570Z",
           "s": "ok",
@@ -4489,6 +4487,11 @@
           "t": "2026-12-25T16:00:06.526Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-25T16:29:41.895Z",
+          "s": "ok",
+          "ms": 165
         }
       ]
     },
@@ -4497,20 +4500,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-25 12:00:07",
-      "last_success_at": "2026-12-25 01:44:46",
-      "last_item_at": "2026-12-25 01:44:46",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20infectious%20diseases&retmax=12&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 2,
-      "entries": 812,
+      "last_run_at": "2026-12-25 16:29:38",
+      "last_success_at": "2026-12-25 16:29:38",
+      "last_item_at": "2026-12-25 16:29:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 813,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T18:00:10.449Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-21T19:56:24.570Z",
           "s": "ok",
@@ -4724,6 +4723,11 @@
           "t": "2026-12-25T16:00:06.526Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-25T16:29:41.895Z",
+          "s": "ok",
+          "ms": 165
         }
       ]
     },
@@ -4957,21 +4961,16 @@
       "name": "PubMed: veterinary parasitology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-25 04:00:17",
-      "last_success_at": "2026-12-24 14:00:22",
-      "last_item_at": "2026-12-24 14:00:22",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20parasitology&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
+      "last_run_at": "2026-12-25 16:29:38",
+      "last_success_at": "2026-12-25 16:29:38",
+      "last_item_at": "2026-12-25 16:29:38",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
       "entries": 351,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-21T19:56:24.570Z",
-          "s": "ok",
-          "ms": 387
-        },
         {
           "t": "2026-12-21T22:00:06.117Z",
           "s": "ok"
@@ -5177,6 +5176,11 @@
           "t": "2026-12-25T16:00:06.526Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-25T16:29:41.895Z",
+          "s": "ok",
+          "ms": 165
         }
       ]
     },
