@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-27T21:24:44.355Z",
+  "generated_at": "2026-12-27T22:00:05.870Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -463,8 +463,8 @@
       "name": "Bing News: фальсифицированные препараты",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-27 18:00:02",
-      "last_success_at": "2026-12-27 18:00:02",
+      "last_run_at": "2026-12-27 22:00:04",
+      "last_success_at": "2026-12-27 22:00:04",
       "last_item_at": "2026-12-27 18:00:02",
       "last_status": "ok",
       "last_error": null,
@@ -683,7 +683,8 @@
         },
         {
           "t": "2026-12-27T21:24:44.700Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 841
         }
       ]
     },
@@ -692,9 +693,9 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-27 18:00:01",
-      "last_success_at": "2026-12-27 18:00:01",
-      "last_item_at": "2026-12-27 18:00:01",
+      "last_run_at": "2026-12-27 22:00:04",
+      "last_success_at": "2026-12-27 22:00:04",
+      "last_item_at": "2026-12-27 22:00:04",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -913,7 +914,8 @@
         },
         {
           "t": "2026-12-27T21:24:44.700Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 800
         }
       ]
     },
@@ -2052,8 +2054,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-27 16:57:11",
-      "last_success_at": "2026-12-27 16:57:11",
+      "last_run_at": "2026-12-27 22:00:03",
+      "last_success_at": "2026-12-27 22:00:03",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2269,7 +2271,8 @@
         },
         {
           "t": "2026-12-27T21:24:44.700Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 1493
         }
       ]
     },
