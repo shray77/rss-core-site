@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-26T23:36:49.954Z",
+  "generated_at": "2026-12-27T00:00:05.794Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -1146,9 +1146,9 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-26 19:40:33",
-      "last_success_at": "2026-12-26 19:40:33",
-      "last_item_at": "2026-12-26 19:40:33",
+      "last_run_at": "2026-12-27 00:00:03",
+      "last_success_at": "2026-12-27 00:00:03",
+      "last_item_at": "2026-12-27 00:00:03",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1363,7 +1363,8 @@
         },
         {
           "t": "2026-12-26T23:36:50.138Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 1429
         }
       ]
     },
@@ -1372,9 +1373,9 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-26 19:40:32",
-      "last_success_at": "2026-12-26 19:40:32",
-      "last_item_at": "2026-12-26 19:40:32",
+      "last_run_at": "2026-12-27 00:00:02",
+      "last_success_at": "2026-12-27 00:00:02",
+      "last_item_at": "2026-12-27 00:00:02",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1589,7 +1590,8 @@
         },
         {
           "t": "2026-12-26T23:36:50.138Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 485
         }
       ]
     },
@@ -2047,8 +2049,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-26 19:40:34",
-      "last_success_at": "2026-12-26 19:40:34",
+      "last_run_at": "2026-12-27 00:00:04",
+      "last_success_at": "2026-12-27 00:00:04",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2263,7 +2265,8 @@
         },
         {
           "t": "2026-12-26T23:36:50.138Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 967
         }
       ]
     },
@@ -2272,9 +2275,9 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-26 19:40:35",
-      "last_success_at": "2026-12-26 19:40:35",
-      "last_item_at": "2026-12-26 19:40:35",
+      "last_run_at": "2026-12-27 00:00:05",
+      "last_success_at": "2026-12-27 00:00:05",
+      "last_item_at": "2026-12-27 00:00:05",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2489,7 +2492,8 @@
         },
         {
           "t": "2026-12-26T23:36:50.138Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 531
         }
       ]
     },
