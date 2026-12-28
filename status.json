@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-28T12:00:03.249Z",
+  "generated_at": "2026-12-28T14:00:18.431Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -17,11 +17,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok",
-          "ms": 288
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -229,6 +224,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -237,20 +236,16 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:15",
-      "last_success_at": "2026-12-28 08:00:15",
-      "last_item_at": "2026-12-28 08:00:15",
+      "last_run_at": "2026-12-28 14:00:07",
+      "last_success_at": "2026-12-28 14:00:07",
+      "last_item_at": "2026-12-28 14:00:07",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 1017,
+      "entries": 1020,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -455,6 +450,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 422
         }
       ]
     },
@@ -463,9 +463,9 @@
       "name": "Bing News: фальсифицированные препараты",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2026-12-28 09:41:53",
-      "last_success_at": "2026-12-28 09:41:53",
-      "last_item_at": "2026-12-28 09:41:53",
+      "last_run_at": "2026-12-28 14:00:17",
+      "last_success_at": "2026-12-28 14:00:17",
+      "last_item_at": "2026-12-28 14:00:17",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -473,11 +473,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok",
-          "ms": 368
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -685,6 +680,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 422
         }
       ]
     },
@@ -703,11 +703,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok",
-          "ms": 339
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -917,6 +912,10 @@
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok",
           "ms": 495
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -925,9 +924,9 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:14",
-      "last_success_at": "2026-12-28 08:00:14",
-      "last_item_at": "2026-12-28 08:00:14",
+      "last_run_at": "2026-12-28 14:00:07",
+      "last_success_at": "2026-12-28 14:00:07",
+      "last_item_at": "2026-12-28 14:00:07",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -935,10 +934,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -1143,6 +1138,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 362
         }
       ]
     },
@@ -1151,9 +1151,9 @@
       "name": "Bing News (world): avian influenza outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:17",
-      "last_success_at": "2026-12-28 08:00:17",
-      "last_item_at": "2026-12-28 08:00:17",
+      "last_run_at": "2026-12-28 14:00:08",
+      "last_success_at": "2026-12-28 14:00:08",
+      "last_item_at": "2026-12-28 14:00:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1161,10 +1161,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -1369,6 +1365,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 377
         }
       ]
     },
@@ -1377,9 +1378,9 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:16",
-      "last_success_at": "2026-12-28 08:00:16",
-      "last_item_at": "2026-12-28 08:00:16",
+      "last_run_at": "2026-12-28 14:00:08",
+      "last_success_at": "2026-12-28 14:00:08",
+      "last_item_at": "2026-12-28 14:00:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1387,10 +1388,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -1595,6 +1592,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 363
         }
       ]
     },
@@ -1603,9 +1605,9 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:15",
-      "last_success_at": "2026-12-28 08:00:15",
-      "last_item_at": "2026-12-28 08:00:15",
+      "last_run_at": "2026-12-28 14:00:08",
+      "last_success_at": "2026-12-28 14:00:08",
+      "last_item_at": "2026-12-28 14:00:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1613,10 +1615,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -1821,6 +1819,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 381
         }
       ]
     },
@@ -1839,11 +1842,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok",
-          "ms": 321
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -2043,6 +2041,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -2061,10 +2063,6 @@
       "stale": true,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "stale"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "stale",
@@ -2269,6 +2267,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "stale"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "stale"
         }
       ]
     },
@@ -2277,20 +2279,16 @@
       "name": "Europe PMC: ветеринарные препринты (bioRxiv/medRxiv/Research Square)",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 09:41:52",
+      "last_run_at": "2026-12-28 14:00:17",
       "last_success_at": "2026-12-28 09:41:52",
       "last_item_at": "2026-12-28 09:41:52",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 503 for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(SRC%3APPR)%20AND%20(veterinary%20OR%20%22animal%20health%22%20OR%20livestock%20OR%20%22companion%20animal%22%20OR%20poultry%20OR%20swine%20OR%20cattle%20OR%20%22animal%20welfare%22)&format=json&pageSize=12&sort=P_PDATE_D%20desc&resultType=core",
+      "consecutive_failures": 1,
       "entries": 435,
       "stale": false,
-      "error_code": null,
+      "error_code": "server",
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok",
@@ -2495,6 +2493,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "err",
+          "e": "server"
         }
       ]
     },
@@ -2513,10 +2516,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -2704,6 +2703,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -2722,10 +2725,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T16:00:03.372Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T18:00:05.002Z",
           "s": "ok"
@@ -2926,6 +2925,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -2944,10 +2947,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -3142,6 +3141,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -3160,10 +3163,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -3359,6 +3358,11 @@
         },
         {
           "t": "2026-12-28T12:00:03.552Z",
+          "s": "err",
+          "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
           "s": "err",
           "e": "rate_limit"
         }
@@ -3380,10 +3384,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
         },
@@ -3582,6 +3582,10 @@
         },
         {
           "t": "2026-12-28T12:00:03.552Z",
+          "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
           "s": "ok"
         }
       ]
@@ -3602,10 +3606,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
         },
@@ -3799,6 +3799,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -3817,10 +3821,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -4016,6 +4016,11 @@
         },
         {
           "t": "2026-12-28T12:00:03.552Z",
+          "s": "err",
+          "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
           "s": "err",
           "e": "rate_limit"
         }
@@ -4037,10 +4042,6 @@
       "error_code": "rate_limit",
       "history": [
         {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
-        {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
         },
@@ -4243,6 +4244,11 @@
           "t": "2026-12-28T12:00:03.552Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -4261,11 +4267,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T16:00:03.372Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-24T18:00:05.002Z",
           "s": "err",
@@ -4477,6 +4478,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -4485,9 +4490,9 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-28 08:00:13",
-      "last_success_at": "2026-12-28 08:00:13",
-      "last_item_at": "2026-12-28 08:00:13",
+      "last_run_at": "2026-12-28 14:00:06",
+      "last_success_at": "2026-12-28 14:00:06",
+      "last_item_at": "2026-12-28 14:00:06",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4495,11 +4500,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T16:00:03.372Z",
-          "s": "ok",
-          "ms": 879
-        },
         {
           "t": "2026-12-24T18:00:05.002Z",
           "s": "ok"
@@ -4714,6 +4714,11 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok",
+          "ms": 5141
         }
       ]
     },
@@ -4732,10 +4737,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -4942,6 +4943,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -4960,10 +4965,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-24T16:00:03.372Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T18:00:05.002Z",
           "s": "ok"
@@ -5170,6 +5171,10 @@
         {
           "t": "2026-12-28T12:00:03.552Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
+          "s": "ok"
         }
       ]
     },
@@ -5188,10 +5193,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-24T14:00:24.137Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-24T16:00:03.372Z",
           "s": "ok"
@@ -5387,6 +5388,11 @@
         },
         {
           "t": "2026-12-28T12:00:03.552Z",
+          "s": "err",
+          "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-28T14:00:19.039Z",
           "s": "err",
           "e": "rate_limit"
         }
