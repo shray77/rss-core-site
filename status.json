@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-31T20:00:30.308Z",
+  "generated_at": "2026-12-31T20:10:30.525Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -2505,7 +2505,7 @@
       "name": "Actions relay (ФСВПС и др.)",
       "enabled": 1,
       "interval_minutes": 0,
-      "last_run_at": "2026-12-31 06:56:53",
+      "last_run_at": "2026-12-31 20:01:07",
       "last_success_at": "2026-10-08 12:16:52",
       "last_item_at": "2026-12-30 19:45:52",
       "last_status": "ok",
