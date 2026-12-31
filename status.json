@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-31T14:00:04.543Z",
+  "generated_at": "2026-12-31T16:00:25.242Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -17,11 +17,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 426
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -228,6 +223,10 @@
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok",
           "ms": 374
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -246,11 +245,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 452
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -454,6 +448,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -472,10 +470,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok",
@@ -682,6 +676,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -700,10 +698,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok",
@@ -912,6 +906,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -930,11 +928,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 436
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -1138,6 +1131,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -1156,11 +1153,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 503
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -1364,6 +1356,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -1382,11 +1378,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 470
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -1590,6 +1581,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -1608,11 +1603,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 492
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -1816,6 +1806,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -1834,11 +1828,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 507
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -2038,6 +2027,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -2056,10 +2049,6 @@
       "stale": true,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T18:00:02.969Z",
-          "s": "stale"
-        },
         {
           "t": "2026-12-27T20:00:04.086Z",
           "s": "stale"
@@ -2267,6 +2256,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "stale"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "stale"
         }
       ]
     },
@@ -2285,10 +2278,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T18:00:02.969Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T20:00:04.086Z",
           "s": "ok"
@@ -2498,6 +2487,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -2516,10 +2509,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -2707,6 +2696,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -2725,10 +2718,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -2933,6 +2922,11 @@
           "t": "2026-12-31T14:00:05.107Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -2941,9 +2935,9 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:21",
-      "last_success_at": "2026-12-31 03:39:21",
-      "last_item_at": "2026-12-31 03:39:21",
+      "last_run_at": "2026-12-31 16:00:22",
+      "last_success_at": "2026-12-31 16:00:22",
+      "last_item_at": "2026-12-31 16:00:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -2952,11 +2946,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
-        {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
         },
@@ -3155,6 +3144,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -3163,9 +3157,9 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:21",
-      "last_success_at": "2026-12-31 03:39:21",
-      "last_item_at": "2026-12-31 03:39:21",
+      "last_run_at": "2026-12-31 16:00:21",
+      "last_success_at": "2026-12-31 16:00:21",
+      "last_item_at": "2026-12-31 16:00:21",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3174,11 +3168,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
-        {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
         },
@@ -3389,6 +3378,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -3397,21 +3391,16 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:22",
+      "last_run_at": "2026-12-31 16:00:15",
       "last_success_at": "2026-12-31 03:39:22",
       "last_item_at": "2026-12-31 03:39:22",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=equine%20medicine&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 1,
       "entries": 281,
       "stale": false,
-      "error_code": null,
+      "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -3617,6 +3606,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -3625,21 +3619,16 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:22",
-      "last_success_at": "2026-12-31 03:39:22",
-      "last_item_at": "2026-12-31 03:39:22",
+      "last_run_at": "2026-12-31 16:00:23",
+      "last_success_at": "2026-12-31 16:00:23",
+      "last_item_at": "2026-12-31 16:00:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 306,
+      "entries": 308,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -3845,6 +3834,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -3853,21 +3847,16 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:23",
-      "last_success_at": "2026-12-31 03:39:23",
-      "last_item_at": "2026-12-31 03:39:23",
+      "last_run_at": "2026-12-31 16:00:24",
+      "last_success_at": "2026-12-31 16:00:24",
+      "last_item_at": "2026-12-31 16:00:24",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 451,
+      "entries": 456,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -4085,6 +4074,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -4093,9 +4087,9 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:23",
-      "last_success_at": "2026-12-31 03:39:23",
-      "last_item_at": "2026-12-31 03:39:23",
+      "last_run_at": "2026-12-31 16:00:23",
+      "last_success_at": "2026-12-31 16:00:23",
+      "last_item_at": "2026-12-31 16:00:23",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4103,11 +4097,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -4313,6 +4302,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -4331,10 +4325,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -4535,6 +4525,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -4553,10 +4547,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T20:00:04.086Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-27T21:24:44.700Z",
           "s": "ok",
@@ -4772,6 +4762,10 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok"
         }
       ]
     },
@@ -4780,21 +4774,16 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:22",
-      "last_success_at": "2026-12-31 03:39:22",
-      "last_item_at": "2026-12-31 03:39:22",
+      "last_run_at": "2026-12-31 16:00:22",
+      "last_success_at": "2026-12-31 16:00:22",
+      "last_item_at": "2026-12-31 16:00:22",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 235,
+      "entries": 236,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "err",
@@ -5000,6 +4989,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     },
@@ -5018,11 +5012,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "err",
@@ -5235,6 +5224,11 @@
           "t": "2026-12-31T14:00:05.107Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -5243,21 +5237,16 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2026-12-31 03:39:20",
-      "last_success_at": "2026-12-31 03:39:20",
-      "last_item_at": "2026-12-31 03:39:20",
+      "last_run_at": "2026-12-31 16:00:21",
+      "last_success_at": "2026-12-31 16:00:21",
+      "last_item_at": "2026-12-31 16:00:21",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 392,
+      "entries": 398,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 4867
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -5469,6 +5458,11 @@
         {
           "t": "2026-12-31T14:00:05.107Z",
           "s": "ok"
+        },
+        {
+          "t": "2026-12-31T16:00:25.947Z",
+          "s": "ok",
+          "ms": 1102
         }
       ]
     }
