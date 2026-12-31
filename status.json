@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2026-12-31T12:00:05.231Z",
+  "generated_at": "2026-12-31T12:10:29.679Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -2047,8 +2047,8 @@
       "name": "Europe PMC: AGRIS — животноводство и здоровье животных",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-31 08:00:13",
-      "last_success_at": "2026-12-31 08:00:13",
+      "last_run_at": "2026-12-31 12:10:29",
+      "last_success_at": "2026-12-31 12:10:29",
       "last_item_at": "2026-11-30 22:00:09",
       "last_status": "ok",
       "last_error": null,
@@ -2267,7 +2267,8 @@
         },
         {
           "t": "2026-12-31T12:00:05.502Z",
-          "s": "stale"
+          "s": "stale",
+          "ms": 1158
         }
       ]
     },
@@ -4544,21 +4545,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2026-12-31 08:00:11",
-      "last_success_at": "2026-12-31 03:39:24",
-      "last_item_at": "2026-12-31 03:39:24",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43258429,43257980,43257898,43257488,43256864,43253716,43253467,43253023,43252396,43252047,43250949,43250101&retmode=xml",
-      "consecutive_failures": 1,
-      "entries": 845,
+      "last_run_at": "2026-12-31 12:10:28",
+      "last_success_at": "2026-12-31 12:10:28",
+      "last_item_at": "2026-12-31 12:10:28",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 848,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-27T16:00:23.309Z",
-          "s": "ok",
-          "ms": 613
-        },
         {
           "t": "2026-12-27T18:00:02.969Z",
           "s": "ok"
@@ -4773,6 +4769,11 @@
           "t": "2026-12-31T12:00:05.502Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2026-12-31T12:10:29.902Z",
+          "s": "ok",
+          "ms": 5522
         }
       ]
     },
