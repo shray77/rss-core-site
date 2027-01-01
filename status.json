@@ -1,6 +1,6 @@
 {
   "service": "rss-core",
-  "generated_at": "2027-01-01T18:00:06.196Z",
+  "generated_at": "2027-01-01T18:07:49.786Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
@@ -235,9 +235,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-01 14:00:10",
-      "last_success_at": "2027-01-01 14:00:10",
-      "last_item_at": "2027-01-01 14:00:10",
+      "last_run_at": "2027-01-01 18:07:49",
+      "last_success_at": "2027-01-01 18:07:49",
+      "last_item_at": "2027-01-01 18:07:49",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -451,7 +451,8 @@
         },
         {
           "t": "2027-01-01T18:00:06.485Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 712
         }
       ]
     },
@@ -2934,15 +2935,15 @@
       "name": "PubMed: bovine mastitis",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:18",
+      "last_run_at": "2027-01-01 18:07:24",
       "last_success_at": "2026-12-31 16:00:22",
       "last_item_at": "2026-12-31 16:00:22",
       "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=bovine%20mastitis&retmax=8&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
+      "last_error": "HTTP 500 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=bovine%20mastitis&retmax=8&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 2,
       "entries": 108,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": "server",
       "history": [
         {
           "t": "2026-12-28T20:00:32.556Z",
@@ -3162,21 +3163,16 @@
       "name": "PubMed: canine parvovirus",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:12",
-      "last_success_at": "2026-12-31 16:00:21",
-      "last_item_at": "2026-12-31 16:00:21",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=canine%20parvovirus&retmax=8&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
+      "last_run_at": "2027-01-01 18:07:45",
+      "last_success_at": "2027-01-01 18:07:45",
+      "last_item_at": "2027-01-01 18:07:45",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
       "entries": 27,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-28T20:00:32.556Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-28T22:00:18.134Z",
           "s": "err",
@@ -3388,6 +3384,11 @@
           "t": "2027-01-01T18:00:06.485Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-01T18:07:50.057Z",
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -3396,9 +3397,9 @@
       "name": "PubMed: equine medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:43",
-      "last_success_at": "2027-01-01 06:00:43",
-      "last_item_at": "2027-01-01 06:00:43",
+      "last_run_at": "2027-01-01 18:07:47",
+      "last_success_at": "2027-01-01 18:07:47",
+      "last_item_at": "2027-01-01 18:07:47",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -3621,7 +3622,8 @@
         },
         {
           "t": "2027-01-01T18:00:06.485Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -3630,21 +3632,16 @@
       "name": "PubMed: feline medicine",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:29",
-      "last_success_at": "2026-12-31 16:00:23",
-      "last_item_at": "2026-12-31 16:00:23",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=feline%20medicine&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 308,
+      "last_run_at": "2027-01-01 18:07:46",
+      "last_success_at": "2027-01-01 18:07:46",
+      "last_item_at": "2027-01-01 18:07:46",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 313,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-28T20:00:32.556Z",
-          "s": "ok",
-          "ms": 672
-        },
         {
           "t": "2026-12-28T22:00:18.134Z",
           "s": "ok"
@@ -3856,6 +3853,11 @@
           "t": "2027-01-01T18:00:06.485Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-01T18:07:50.057Z",
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -3864,21 +3866,16 @@
       "name": "PubMed: veterinary anesthesia and analgesia",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:40",
-      "last_success_at": "2026-12-31 16:00:24",
-      "last_item_at": "2026-12-31 16:00:24",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20anesthesia%20OR%20analgesia&retmax=5&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 456,
+      "last_run_at": "2027-01-01 18:07:47",
+      "last_success_at": "2027-01-01 18:07:47",
+      "last_item_at": "2027-01-01 18:07:47",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 461,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-28T20:00:32.556Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-28T22:00:18.134Z",
           "s": "err",
@@ -4096,6 +4093,11 @@
           "t": "2027-01-01T18:00:06.485Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-01T18:07:50.057Z",
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -4104,9 +4106,9 @@
       "name": "PubMed: veterinary dermatology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:44",
-      "last_success_at": "2027-01-01 06:00:44",
-      "last_item_at": "2027-01-01 06:00:44",
+      "last_run_at": "2027-01-01 18:07:48",
+      "last_success_at": "2027-01-01 18:07:48",
+      "last_item_at": "2027-01-01 18:07:48",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -4317,7 +4319,8 @@
         },
         {
           "t": "2027-01-01T18:00:06.485Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -4548,13 +4551,13 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-01 14:00:10",
-      "last_success_at": "2027-01-01 14:00:10",
-      "last_item_at": "2027-01-01 14:00:10",
+      "last_run_at": "2027-01-01 18:07:48",
+      "last_success_at": "2027-01-01 18:07:48",
+      "last_item_at": "2027-01-01 18:07:48",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 859,
+      "entries": 860,
       "stale": false,
       "error_code": null,
       "history": [
@@ -4775,7 +4778,8 @@
         },
         {
           "t": "2027-01-01T18:00:06.485Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -4784,21 +4788,16 @@
       "name": "PubMed: veterinary oncology",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:23",
-      "last_success_at": "2026-12-31 16:00:22",
-      "last_item_at": "2026-12-31 16:00:22",
-      "last_status": "error",
-      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20oncology&retmax=6&sort=date&datetype=edat&reldate=30&retmode=json",
-      "consecutive_failures": 1,
-      "entries": 236,
+      "last_run_at": "2027-01-01 18:07:46",
+      "last_success_at": "2027-01-01 18:07:46",
+      "last_item_at": "2027-01-01 18:07:46",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "entries": 241,
       "stale": false,
-      "error_code": "rate_limit",
+      "error_code": null,
       "history": [
-        {
-          "t": "2026-12-28T20:00:32.556Z",
-          "s": "ok",
-          "ms": 672
-        },
         {
           "t": "2026-12-28T22:00:18.134Z",
           "s": "ok"
@@ -5004,6 +5003,11 @@
           "t": "2027-01-01T18:00:06.485Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-01T18:07:50.057Z",
+          "s": "ok",
+          "ms": 732
         }
       ]
     },
@@ -5252,13 +5256,13 @@
       "name": "PubMed: veterinary surgery",
       "enabled": 1,
       "interval_minutes": 720,
-      "last_run_at": "2027-01-01 06:00:44",
-      "last_success_at": "2027-01-01 06:00:44",
-      "last_item_at": "2027-01-01 06:00:44",
+      "last_run_at": "2027-01-01 18:07:47",
+      "last_success_at": "2027-01-01 18:07:47",
+      "last_item_at": "2027-01-01 18:07:47",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 404,
+      "entries": 406,
       "stale": false,
       "error_code": null,
       "history": [
@@ -5471,7 +5475,8 @@
         },
         {
           "t": "2027-01-01T18:00:06.485Z",
-          "s": "ok"
+          "s": "ok",
+          "ms": 732
         }
       ]
     }
