@@ -1,15 +1,15 @@
 {
   "service": "rss-core",
-  "generated_at": "2027-01-02T08:00:35.190Z",
+  "generated_at": "2027-01-02T10:00:13.784Z",
   "sources": [
     {
       "id": "bing-outbreak-achs",
       "name": "Bing News: вспышки АЧС",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2027-01-02 04:00:13",
-      "last_success_at": "2027-01-02 04:00:13",
-      "last_item_at": "2027-01-02 04:00:13",
+      "last_run_at": "2027-01-02 10:00:11",
+      "last_success_at": "2027-01-02 10:00:11",
+      "last_item_at": "2027-01-02 10:00:11",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -17,10 +17,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -227,6 +223,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 820
         }
       ]
     },
@@ -235,9 +236,9 @@
       "name": "Bing News: вспышки ящур / грипп птиц",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-02 04:00:12",
-      "last_success_at": "2027-01-02 04:00:12",
-      "last_item_at": "2027-01-02 04:00:12",
+      "last_run_at": "2027-01-02 10:00:10",
+      "last_success_at": "2027-01-02 10:00:10",
+      "last_item_at": "2027-01-02 10:00:10",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -245,10 +246,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -452,6 +449,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 847
         }
       ]
     },
@@ -470,10 +472,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -681,6 +679,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -689,9 +691,9 @@
       "name": "Bing News: приостановка серий",
       "enabled": 1,
       "interval_minutes": 180,
-      "last_run_at": "2027-01-02 04:00:11",
-      "last_success_at": "2027-01-02 04:00:11",
-      "last_item_at": "2027-01-02 04:00:11",
+      "last_run_at": "2027-01-02 10:00:08",
+      "last_success_at": "2027-01-02 10:00:08",
+      "last_item_at": "2027-01-02 10:00:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -699,10 +701,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -911,6 +909,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 764
         }
       ]
     },
@@ -919,8 +922,8 @@
       "name": "Bing News: недоброкачественные ветпрепараты",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-02 04:00:11",
-      "last_success_at": "2027-01-02 04:00:11",
+      "last_run_at": "2027-01-02 10:00:09",
+      "last_success_at": "2027-01-02 10:00:09",
       "last_item_at": "2027-01-02 04:00:11",
       "last_status": "ok",
       "last_error": null,
@@ -929,10 +932,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -1136,6 +1135,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 603
         }
       ]
     },
@@ -1154,10 +1158,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -1361,6 +1361,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -1369,9 +1373,9 @@
       "name": "Bing News (world): african swine fever outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-02 05:58:41",
-      "last_success_at": "2027-01-02 05:58:41",
-      "last_item_at": "2027-01-02 00:05:04",
+      "last_run_at": "2027-01-02 10:00:12",
+      "last_success_at": "2027-01-02 10:00:12",
+      "last_item_at": "2027-01-02 10:00:12",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1379,10 +1383,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -1586,6 +1586,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 792
         }
       ]
     },
@@ -1594,20 +1599,16 @@
       "name": "Bing News (world): foot-and-mouth outbreaks",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-02 05:58:41",
-      "last_success_at": "2027-01-02 05:58:41",
-      "last_item_at": "2027-01-02 00:05:03",
+      "last_run_at": "2027-01-02 10:00:12",
+      "last_success_at": "2027-01-02 10:00:12",
+      "last_item_at": "2027-01-02 10:00:12",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
-      "entries": 822,
+      "entries": 823,
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -1811,6 +1812,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 850
         }
       ]
     },
@@ -1819,9 +1825,9 @@
       "name": "Bing News (world): lumpy skin disease outbreaks",
       "enabled": 1,
       "interval_minutes": 360,
-      "last_run_at": "2027-01-02 00:00:03",
-      "last_success_at": "2027-01-02 00:00:03",
-      "last_item_at": "2027-01-02 00:00:03",
+      "last_run_at": "2027-01-02 10:00:08",
+      "last_success_at": "2027-01-02 10:00:08",
+      "last_item_at": "2027-01-02 10:00:08",
       "last_status": "ok",
       "last_error": null,
       "consecutive_failures": 0,
@@ -1829,10 +1835,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -2032,6 +2034,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok",
+          "ms": 809
         }
       ]
     },
@@ -2050,11 +2057,6 @@
       "stale": true,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T12:00:18.896Z",
-          "s": "stale",
-          "ms": 449
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "stale"
@@ -2261,6 +2263,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "stale"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "stale"
         }
       ]
     },
@@ -2279,10 +2285,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok",
@@ -2489,6 +2491,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -2507,10 +2513,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "ok"
@@ -2698,6 +2700,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -2716,10 +2722,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -2926,6 +2928,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -2944,11 +2950,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -3160,6 +3161,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -3178,11 +3183,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-29T12:00:18.896Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "err",
@@ -3386,6 +3386,11 @@
         },
         {
           "t": "2027-01-02T08:00:35.419Z",
+          "s": "err",
+          "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
           "s": "err",
           "e": "rate_limit"
         }
@@ -3407,11 +3412,6 @@
       "error_code": null,
       "history": [
         {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
-        {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
           "e": "rate_limit"
@@ -3623,6 +3623,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -3641,11 +3645,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-29T12:00:18.896Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "err",
@@ -3857,6 +3856,11 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -3875,11 +3879,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T12:00:18.896Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "err",
@@ -4091,6 +4090,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -4109,11 +4112,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -4314,6 +4312,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -4332,10 +4334,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "ok"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -4536,6 +4534,10 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -4544,21 +4546,16 @@
       "name": "PubMed: veterinary infectious diseases",
       "enabled": 1,
       "interval_minutes": 240,
-      "last_run_at": "2027-01-02 04:00:10",
+      "last_run_at": "2027-01-02 10:00:07",
       "last_success_at": "2027-01-02 04:00:10",
       "last_item_at": "2027-01-02 04:00:10",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_failures": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429 for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=veterinary%20infectious%20diseases&retmax=12&sort=date&datetype=edat&reldate=30&retmode=json",
+      "consecutive_failures": 1,
       "entries": 860,
       "stale": false,
-      "error_code": null,
+      "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-29T12:22:05.382Z",
-          "s": "ok",
-          "ms": 2575
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "ok"
@@ -4769,6 +4766,11 @@
         {
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -4787,11 +4789,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T12:00:18.896Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T14:00:03.763Z",
           "s": "err",
@@ -4997,6 +4994,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     },
@@ -5015,11 +5016,6 @@
       "stale": false,
       "error_code": "rate_limit",
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -5237,6 +5233,11 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "err",
           "e": "rate_limit"
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "err",
+          "e": "rate_limit"
         }
       ]
     },
@@ -5255,11 +5256,6 @@
       "stale": false,
       "error_code": null,
       "history": [
-        {
-          "t": "2026-12-29T10:00:36.340Z",
-          "s": "err",
-          "e": "rate_limit"
-        },
         {
           "t": "2026-12-29T12:00:18.896Z",
           "s": "err",
@@ -5466,6 +5462,10 @@
           "t": "2027-01-02T08:00:35.419Z",
           "s": "ok",
           "ms": 2620
+        },
+        {
+          "t": "2027-01-02T10:00:14.336Z",
+          "s": "ok"
         }
       ]
     }
